@@ -1,0 +1,17 @@
+=== top_ice40 ===
+
+   Number of wires:               3420
+   Number of wire bits:           8910
+   Number of public wires:         412
+   Number of public wire bits:    2104
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               5412
+     SB_CARRY                      610
+     SB_DFF                        980
+     SB_DFFE                      1420
+     SB_LUT4                      2360
+     SB_RAM40_4K                    18
+     SB_MAC16                        6
+     SB_IO                          18

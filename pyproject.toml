@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "util-budget"
+version = "0.1.0"
+description = "Zero-dependency FPGA resource utilization budget auditor and regression comparator for Vivado and Yosys"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+util-budget = "util_budget.cli:main"
